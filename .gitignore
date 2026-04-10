@@ -1,0 +1,45 @@
+# ==========================================
+# Fisiere specifice Visual Studio
+# ==========================================
+.vs/
+*.user
+*.sln
+*.vcxproj
+*.vcxproj.filters
+
+# ==========================================
+# Fisiere si foldere generate de CMake
+# ==========================================
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# Fisiere de proiect adiacente generate de CMake
+ALL_BUILD.vcxproj*
+ZERO_CHECK.vcxproj*
+COPY_DLLS.vcxproj*
+
+# ==========================================
+# Foldere de build si output (rezultatele compilarii)
+# ==========================================
+build/
+bin/
+out/
+lib/
+Debug/
+Release/
+x64/
+x86/
+
+# ==========================================
+# Fisiere binare si obiecte temporare
+# ==========================================
+*.obj
+*.exe
+*.dll
+*.lib
+*.pdb
+*.ilk
+*.idb
+*.exp
